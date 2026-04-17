@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Nivruttinath
 
-<!--
-**NivruttinathNagrikar/NivruttinathNagrikar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Systems Engineer** with 3+ years of hands-on experience in firmware, edge AI, drones, and field-deployed systems.
 
-Here are some ideas to get you started:
+### 🛠️ Core Skills
+- **Embedded & Firmware**: Embedded C/C++, FreeRTOS, ESP32, Arduino, Raspberry Pi, Pixhawk / ArduPilot
+- **Perception & Edge AI**: Python, OpenCV, TensorFlow Lite, NVIDIA Jetson (Nano/Orin)
+- **Systems**: Embedded Linux, ROS (Robot Operating System), MQTT, PCB design & power budgeting
+- **Field Systems**: Long-range wireless, system integration, motor test rigs, field deployment
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔥 Featured Projects
+- [ESP32 MQTT IoT Sensor Network](#) → Production-ready long-range sensor system
+- [Jetson Nano Real-time Object Detection](#) → Edge AI pipeline deployed in field
+- [Pixhawk + ROS Autonomous Drone Integration](#) → Custom mission firmware
+- [Custom Motor Test Rig with Data Logging](#) → Used for motor characterization
+
+### 📬 Open for Freelance / Contract Work
+- Custom firmware development
+- Edge AI / Computer Vision solutions
+- Drone / UGV autonomy & telemetry
+- IoT & long-range wireless systems
+- PCB design + firmware integration
+
+**Currently available for projects** → DM me or mail at [nnivruttinath26@gmail.com]
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=NivruttinathNagrikar&show_icons=true&theme=radical)
